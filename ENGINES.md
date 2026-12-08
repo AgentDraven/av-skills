@@ -4,8 +4,11 @@ Every AV skill in this repository wraps exactly one merit-* engine skill in [Age
 
 | AV wrapper (this repo) | Merit-* engine (merit-agent-skills) | Engine status | ROI course |
 |---|---|---|---|
-| av-value-map | merit-value-map | To be authored | Get Hired with AI |
-| av-outreach-note | merit-outreach-note | To be authored | Get Hired with AI |
+| av-need-finder | merit-need-finder | To be authored | Get Hired with AI |
+| av-value-mapper | merit-value-mapper | To be authored | Get Hired with AI |
+| av-outreach | merit-outreach | To be authored | Get Hired with AI |
+| av-value-map | merit-value-map | To be authored | Get Hired with AI (superseded Dec 7, 2026 by av-need-finder + av-value-mapper) |
+| av-outreach-note | merit-outreach-note | To be authored | Get Hired with AI (superseded Dec 7, 2026 by av-outreach) |
 | av-my-assistant | merit-assistant-setup | To be authored | Agent in an Hour |
 | av-token-tracker | merit-optimize-tokens | Exists, published | ~70% Fewer Tokens |
 | av-game-forge | merit-game-builder | To be authored | Build Your Game with AI |

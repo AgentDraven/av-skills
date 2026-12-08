@@ -18,7 +18,7 @@ The full 1:1 map, with the honest status of each engine, is in [ENGINES.md](ENGI
 
 | ROI course | AV skills it introduces | What the student leaves with |
 |---|---|---|
-| Get Hired with AI | av-value-map, then av-outreach-note | A value map for a real role, and a three-sentence note to its hiring manager |
+| Get Hired with AI | av-need-finder, then av-value-mapper, then av-outreach | The real needs inside a posting, a value map for a real role, and a three-sentence note to its hiring manager |
 | Agent in an Hour | av-my-assistant | An assistant with memory, a notebook, and three scheduled checks |
 | ~70% Fewer Tokens | av-token-tracker | A counted tracker, the three fixes applied, a dated before measurement |
 | Build Your Game with AI | av-game-forge | A playable game in a single file, with one rule changed by the student |
