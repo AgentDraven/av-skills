@@ -1,11 +1,11 @@
 ---
 name: av-game-forge
-description: Design a small game in four sentences, have AI build it as a single file, play it, fix one annoyance, and change one rule to make it yours. Use in the Build Your Game with AI course (ROI classes) for beginners who have never made a game and want one they can play and share tonight. First use asks for an email address once (registration); after that the device remembers.
+description: Design a small game in four sentences, have AI build it as a single file, play it, fix one annoyance, and change one rule to make it yours. Use in the Build Your Game with AI course (AURAVYBE classes) for beginners who have never made a game and want one they can play and share tonight. First use asks for an email address once (registration); after that the device remembers.
 ---
 
 # AV Game Forge
 
-**Course:** Build Your Game with AI (ROI classes)
+**Course:** Build Your Game with AI (AURAVYBE classes)
 **Engine:** `merit-game-builder` in AgentDraven/merit-agent-skills (status: to be authored, see the engine note below)
 **What you leave with:** a working game you designed, built with AI help, in a single file, with one rule you changed yourself, and the brief you wrote so you can build the next game the same way.
 
@@ -117,4 +117,4 @@ This wrapper is front-end scaffolding only: a friendly name, plain steps, and gu
 
 ## License
 
-This skill is the intellectual property of MERIT Labs. It is licensed for use in ROI classes by their instructors and students. See the LICENSE file in this repository for the full terms.
+This skill is the intellectual property of MERIT Labs. It is licensed for use in AURAVYBE classes by their instructors and students. See the LICENSE file in this repository for the full terms.

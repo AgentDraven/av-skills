@@ -1,11 +1,11 @@
 ---
 name: av-token-tracker
-description: Count what your AI assistant actually spends, find the three wastes (checks that change nothing, fat context, clock-driven jobs), apply the three fixes, and start a before-and-after measurement of your own. Use in the ~70% Fewer Tokens course (ROI classes) when an assistant or agent setup burns its weekly token pool by mid-week. First use asks for an email address once (registration); after that the device remembers.
+description: Count what your AI assistant actually spends, find the three wastes (checks that change nothing, fat context, clock-driven jobs), apply the three fixes, and start a before-and-after measurement of your own. Use in the ~70% Fewer Tokens course (AURAVYBE classes) when an assistant or agent setup burns its weekly token pool by mid-week. First use asks for an email address once (registration); after that the device remembers.
 ---
 
 # AV Token Tracker
 
-**Course:** ~70% Fewer Tokens: How Our AI Team Did It (ROI classes)
+**Course:** ~70% Fewer Tokens: How Our AI Team Did It (AURAVYBE classes)
 **Engine:** `merit-optimize-tokens` in AgentDraven/merit-agent-skills (status: EXISTS and published, see the engine note below)
 **Start from:** an existing assistant or recurring AI jobs (if you have neither, take Agent in an Hour first and build one with av-my-assistant)
 **What you leave with:** a tracker page counting your own spend, your top wastes marked, a written fix for each, and a dated BEFORE measurement.
@@ -83,7 +83,7 @@ One week from today, fill the same page again and write "AFTER." Compare the two
 
 This wrapper is front-end scaffolding only: a friendly name, plain steps, and guardrails for a first-timer. The work itself is done 1:1 by its engine skill, **merit-optimize-tokens**, through the ms-auth layer: the wrapper presents your registration credential, the engine verifies it, runs, and the run writes its metrics line.
 
-**Engine status, stated plainly:** merit-optimize-tokens EXISTS. It is published in AgentDraven/merit-agent-skills, and it carries the full method this wrapper teaches: the counted baseline, the zero-change analysis, scenario plans with token estimates, and the weekly measurement tracker. This wrapper is its classroom front end for the ROI course: same method, sized for one setup and one sitting.
+**Engine status, stated plainly:** merit-optimize-tokens EXISTS. It is published in AgentDraven/merit-agent-skills, and it carries the full method this wrapper teaches: the counted baseline, the zero-change analysis, scenario plans with token estimates, and the weekly measurement tracker. This wrapper is its classroom front end for the AURAVYBE course: same method, sized for one setup and one sitting.
 
 ## After the class
 
@@ -93,4 +93,4 @@ This wrapper is front-end scaffolding only: a friendly name, plain steps, and gu
 
 ## License
 
-This skill is the intellectual property of MERIT Labs. It is licensed for use in ROI classes by their instructors and students. See the LICENSE file in this repository for the full terms.
+This skill is the intellectual property of MERIT Labs. It is licensed for use in AURAVYBE classes by their instructors and students. See the LICENSE file in this repository for the full terms.

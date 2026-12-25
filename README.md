@@ -1,6 +1,6 @@
 # AV Skills
 
-Free student-facing skills for ROI classes, published by MERIT Labs.
+Free student-facing skills for AURAVYBE classes, published by MERIT Labs.
 
 An AV skill is the friendly front door to a MERIT skill. Students meet the AV skill in class, use it on their own material, and take it home for free. Underneath, the real work is always done by a merit-* engine skill. One engine, two faces.
 
@@ -16,7 +16,7 @@ The full 1:1 map, with the honest status of each engine, is in [ENGINES.md](ENGI
 
 ## The course map
 
-| ROI course | AV skills it introduces | What the student leaves with |
+| AURAVYBE course | AV skills it introduces | What the student leaves with |
 |---|---|---|
 | Get Hired with AI | av-need-finder, then av-value-mapper, then av-outreach | The real needs inside a posting, a value map for a real role, and a three-sentence note to its hiring manager |
 | Agent in an Hour | av-my-assistant | An assistant with memory, a notebook, and three scheduled checks |
@@ -38,7 +38,7 @@ Registration is built into first use, and it is deliberately small:
 
 ## The license, in plain words
 
-All skills and contents in this repository are the intellectual property of **MERIT Labs**. They are licensed for use in **ROI classes** by their instructors and students. Using them outside ROI classes, redistributing them, sublicensing them, or building derivative offerings from them requires prior written permission from MERIT Labs. Using a skill gives you no ownership of it. The full terms are in [LICENSE](LICENSE). Public here means visible, not ownerless.
+All skills and contents in this repository are the intellectual property of **MERIT Labs**. They are licensed for use in **AURAVYBE classes** by their instructors and students. Using them outside AURAVYBE classes, redistributing them, sublicensing them, or building derivative offerings from them requires prior written permission from MERIT Labs. Using a skill gives you no ownership of it. The full terms are in [LICENSE](LICENSE). Public here means visible, not ownerless.
 
 ## Repository layout
 
@@ -50,9 +50,9 @@ skills/
   av-token-tracker/SKILL.md   (~70% Fewer Tokens)
   av-game-forge/SKILL.md      (Build Your Game with AI)
 ENGINES.md                    (the 1:1 wrapper to engine map)
-LICENSE                       (MERIT Labs license, ROI classes)
+LICENSE                       (MERIT Labs license, AURAVYBE classes)
 ```
 
 ## Status
 
-v0.1.0: the five wrappers for the four ROI courses. One engine (merit-optimize-tokens, behind av-token-tracker) is published today; the other three engines are on the authoring list and each wrapper says so plainly in its own file. The wrappers are complete teaching scaffolding either way: a class can run on them now.
+v0.1.0: the five wrappers for the four AURAVYBE courses. One engine (merit-optimize-tokens, behind av-token-tracker) is published today; the other three engines are on the authoring list and each wrapper says so plainly in its own file. The wrappers are complete teaching scaffolding either way: a class can run on them now.

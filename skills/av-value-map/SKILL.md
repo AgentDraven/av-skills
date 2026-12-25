@@ -1,11 +1,11 @@
 ---
 name: av-value-map
-description: Turn one job posting into a value map: the hiring manager's real needs on the left, your proof on the right. Use in the Get Hired with AI course (ROI classes) when a student has a job posting for a role they want and needs to see what the manager is actually paying to fix. First use asks for an email address once (registration); after that the device remembers.
+description: Turn one job posting into a value map: the hiring manager's real needs on the left, your proof on the right. Use in the Get Hired with AI course (AURAVYBE classes) when a student has a job posting for a role they want and needs to see what the manager is actually paying to fix. First use asks for an email address once (registration); after that the device remembers.
 ---
 
 # AV Value Map
 
-**Course:** Get Hired with AI (ROI classes)
+**Course:** Get Hired with AI (AURAVYBE classes)
 **Engine:** `merit-value-map` in AgentDraven/merit-agent-skills (status: to be authored, see the engine note below)
 **What you leave with:** a value map for one real role: three needs the manager is paying to make go away, each matched to proof from your own life, with numbers.
 
@@ -101,4 +101,4 @@ This wrapper is front-end scaffolding only: a friendly name, plain steps, and gu
 
 ## License
 
-This skill is the intellectual property of MERIT Labs. It is licensed for use in ROI classes by their instructors and students. See the LICENSE file in this repository for the full terms.
+This skill is the intellectual property of MERIT Labs. It is licensed for use in AURAVYBE classes by their instructors and students. See the LICENSE file in this repository for the full terms.

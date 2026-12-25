@@ -1,11 +1,11 @@
 ---
 name: av-my-assistant
-description: Build a working personal AI assistant in about an hour, no code: an About Me brief it remembers, a four-section notebook it reads first, and three scheduled checks. Use in the Agent in an Hour course (ROI classes) when a student is tired of re-explaining themselves to their AI chat every day. First use asks for an email address once (registration); after that the device remembers.
+description: Build a working personal AI assistant in about an hour, no code: an About Me brief it remembers, a four-section notebook it reads first, and three scheduled checks. Use in the Agent in an Hour course (AURAVYBE classes) when a student is tired of re-explaining themselves to their AI chat every day. First use asks for an email address once (registration); after that the device remembers.
 ---
 
 # AV My Assistant
 
-**Course:** Agent in an Hour, Live, No Code: Build Your AI Assistant (ROI classes)
+**Course:** Agent in an Hour, Live, No Code: Build Your AI Assistant (AURAVYBE classes)
 **Engine:** `merit-assistant-setup` in AgentDraven/merit-agent-skills (status: to be authored, see the engine note below)
 **What you leave with:** an assistant that knows who you are, a notebook it reads at the start of every session, and three checks that run on a rhythm you chose.
 
@@ -126,4 +126,4 @@ This wrapper is front-end scaffolding only: a friendly name, plain steps, and gu
 
 ## License
 
-This skill is the intellectual property of MERIT Labs. It is licensed for use in ROI classes by their instructors and students. See the LICENSE file in this repository for the full terms.
+This skill is the intellectual property of MERIT Labs. It is licensed for use in AURAVYBE classes by their instructors and students. See the LICENSE file in this repository for the full terms.

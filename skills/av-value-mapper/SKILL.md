@@ -1,11 +1,11 @@
 ---
 name: av-value-mapper
-description: Match your proof to a hiring manager's real needs and lay out the finished value map: needs on the left, your proof on the right, with numbers. Use in the Get Hired with AI course (ROI classes) after av-need-finder, when a student has the three proven needs for a role and is ready to map their own experience onto them. First use asks for an email address once (registration); after that the device remembers.
+description: Match your proof to a hiring manager's real needs and lay out the finished value map: needs on the left, your proof on the right, with numbers. Use in the Get Hired with AI course (AURAVYBE classes) after av-need-finder, when a student has the three proven needs for a role and is ready to map their own experience onto them. First use asks for an email address once (registration); after that the device remembers.
 ---
 
 # AV Value Mapper
 
-**Course:** Get Hired with AI (ROI classes)
+**Course:** Get Hired with AI (AURAVYBE classes)
 
 **Engine:** `merit-value-mapper` in AgentDraven/merit-agent-skills (status: to be authored, see the engine note below)
 
@@ -84,4 +84,4 @@ This wrapper is front-end scaffolding only: a friendly name, plain steps, and gu
 
 ## License
 
-This skill is the intellectual property of MERIT Labs. It is licensed for use in ROI classes by their instructors and students. See the LICENSE file in this repository for the full terms.
+This skill is the intellectual property of MERIT Labs. It is licensed for use in AURAVYBE classes by their instructors and students. See the LICENSE file in this repository for the full terms.

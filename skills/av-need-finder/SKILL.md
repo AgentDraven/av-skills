@@ -1,11 +1,11 @@
 ---
 name: av-need-finder
-description: Find the real needs inside one job posting: the three problems the hiring manager is paying to make go away, each proven by a quoted line, plus the scorecard the manager is measured on. Use in the Get Hired with AI course (ROI classes) when a student has a job posting for a role they want and needs to see what the manager is actually paying to fix. First use asks for an email address once (registration); after that the device remembers.
+description: Find the real needs inside one job posting: the three problems the hiring manager is paying to make go away, each proven by a quoted line, plus the scorecard the manager is measured on. Use in the Get Hired with AI course (AURAVYBE classes) when a student has a job posting for a role they want and needs to see what the manager is actually paying to fix. First use asks for an email address once (registration); after that the device remembers.
 ---
 
 # AV Need Finder
 
-**Course:** Get Hired with AI (ROI classes)
+**Course:** Get Hired with AI (AURAVYBE classes)
 
 **Engine:** `merit-need-finder` in AgentDraven/merit-agent-skills (status: to be authored, see the engine note below)
 
@@ -78,4 +78,4 @@ This wrapper is front-end scaffolding only: a friendly name, plain steps, and gu
 
 ## License
 
-This skill is the intellectual property of MERIT Labs. It is licensed for use in ROI classes by their instructors and students. See the LICENSE file in this repository for the full terms.
+This skill is the intellectual property of MERIT Labs. It is licensed for use in AURAVYBE classes by their instructors and students. See the LICENSE file in this repository for the full terms.

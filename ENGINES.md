@@ -2,7 +2,7 @@
 
 Every AV skill in this repository wraps exactly one merit-* engine skill in [AgentDraven/merit-agent-skills](https://github.com/AgentDraven/merit-agent-skills). The wrapper is scaffolding; the engine does the work. Calls pass through the ms-auth registration layer, and every run writes a metrics line.
 
-| AV wrapper (this repo) | Merit-* engine (merit-agent-skills) | Engine status | ROI course |
+| AV wrapper (this repo) | Merit-* engine (merit-agent-skills) | Engine status | AURAVYBE course |
 |---|---|---|---|
 | av-need-finder | merit-need-finder | To be authored | Get Hired with AI |
 | av-value-mapper | merit-value-mapper | To be authored | Get Hired with AI |
